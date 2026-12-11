@@ -55,5 +55,15 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/dataroom",
+      "destination": "https://tacitlabs-dataroom.vercel.app/"
+    },
+    {
+      "source": "/dataroom/:path*",
+      "destination": "https://tacitlabs-dataroom.vercel.app/:path*"
+    }
   ]
 }
